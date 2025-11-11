@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Leaderboard — NG LEGENDS</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="brand">
+    <div class="logo">NG <span>LEGENDS</span></div>
+  </div>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="register.html">Join Tournament</a>
+    <a href="rules.html">Rules</a>
+    <a href="leaderboard.html" class="active">Leaderboard</a>
+  </nav>
+  <button class="hamburger" aria-label="menu">☰</button>
+</header>
+
+<main class="content">
+  <h2>🏆 Leaderboard</h2>
+  <p class="muted">Top players — demo data. Registrations will append to this list.</p>
+  <table class="leaderboard" id="leaderboardTable">
+    <thead>
+      <tr><th>Rank</th><th>Player</th><th>Squad</th><th>Points</th></tr>
+    </thead>
+    <tbody>
+      <!-- sample rows -->
+      <tr><td>1</td><td>ShadowRider</td><td>Lone Wolves</td><td>1250</td></tr>
+      <tr><td>2</td><td>FlameQueen</td><td>Red Valkyrie</td><td>1190</td></tr>
+      <tr><td>3</td><td>GhostBlade</td><td>Nightfall</td><td>1080</td></tr>
+    </tbody>
+  </table>
+
+  <div class="leader-actions">
+    <button id="loadRegs" class="btn outline">Load Registrations</button>
+    <button id="clearRegs" class="btn">Clear Stored Registrations</button>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <p>© 2025 NG LEGENDS</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

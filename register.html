@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Register — NG LEGENDS</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="brand">
+    <div class="logo">NG <span>LEGENDS</span></div>
+  </div>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="register.html" class="active">Join Tournament</a>
+    <a href="rules.html">Rules</a>
+    <a href="leaderboard.html">Leaderboard</a>
+  </nav>
+  <button class="hamburger" aria-label="menu">☰</button>
+</header>
+
+<main class="form-main">
+  <section class="form-card">
+    <h2>📝 Player Registration</h2>
+    <form id="registrationForm" novalidate>
+      <label for="playerName">Player Name *</label>
+      <input id="playerName" name="playerName" required minlength="2" placeholder="Example: ShadowRider">
+
+      <label for="freeFireID">Free Fire ID *</label>
+      <input id="freeFireID" name="freeFireID" required placeholder="Numeric or alphanumeric ID">
+
+      <label for="squadName">Squad Name (optional)</label>
+      <input id="squadName" name="squadName" placeholder="Team Alpha">
+
+      <label for="phone">Phone Number *</label>
+      <input id="phone" name="phone" required pattern='[0-9]{10}' placeholder="10 digit mobile number">
+
+      <label for="email">Email *</label>
+      <input id="email" name="email" type="email" required placeholder="you@example.com">
+
+      <label for="tournament">Select Tournament</label>
+      <select id="tournament" name="tournament">
+        <option>Solo Clash — Nov 20, 2025</option>
+        <option>Squad Battle — Nov 28, 2025</option>
+        <option>Survivor Showdown — Dec 05, 2025</option>
+      </select>
+
+      <button class="btn" type="submit">Submit Registration</button>
+      <p id="formMsg" class="form-msg" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>© 2025 NG LEGENDS</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

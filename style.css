@@ -1,0 +1,94 @@
+/* NG LEGENDS - Dark Neon Theme */
+:root{
+  --bg:#0b0c10;
+  --card:#0f1620;
+  --muted:#9aa4b2;
+  --accent:#00f5d4;
+  --accent2:#7b61ff;
+  --glass: rgba(255,255,255,0.04);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: radial-gradient(1200px 400px at 10% 10%, rgba(123,97,255,0.06), transparent), var(--bg);
+  color:#e6eef6;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* header */
+.site-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+  padding:0.9rem 1rem;
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
+  border-bottom:1px solid rgba(255,255,255,0.03);
+  position:sticky;
+  top:0;
+  z-index:50;
+}
+.brand{display:flex;flex-direction:column}
+.logo{font-weight:800;color:var(--accent);letter-spacing:1px}
+.logo span{color:var(--accent2);margin-left:6px}
+.slogan{font-size:12px;color:var(--muted);margin-top:2px}
+.nav{display:flex;gap:1rem;align-items:center}
+.nav a{color:var(--muted);text-decoration:none;padding:8px 10px;border-radius:8px}
+.nav a.active, .nav a:hover{background:linear-gradient(90deg, rgba(0,245,212,0.06), rgba(123,97,255,0.04));color:var(--accent)}
+.hamburger{display:none;background:none;border:0;color:var(--muted);font-size:20px}
+
+/* hero */
+.hero{padding:2rem 1rem}
+.hero-inner{display:grid;grid-template-columns:1fr 420px;gap:1.5rem;align-items:center;max-width:1100px;margin:0 auto}
+.hero-text h1{font-size:44px;margin:0 0 0.2rem;color:linear-gradient(90deg,var(--accent),var(--accent2))}
+.lead{color:var(--muted);margin-bottom:1rem}
+.btn{display:inline-block;padding:10px 18px;border-radius:999px;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#001220;text-decoration:none;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,0.6)}
+.btn.outline{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--accent);box-shadow:none}
+.cta{display:flex;gap:0.8rem;align-items:center}
+
+/* banner art */
+.hero-art img{width:100%;max-width:520px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);background:var(--glass);padding:10px;}
+
+/* upcoming */
+.upcoming{max-width:1100px;margin:1.5rem auto;padding:0 1rem}
+.upcoming h2{margin-bottom:1rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:1.1rem;border-radius:10px;border:1px solid rgba(255,255,255,0.03);box-shadow:0 6px 24px rgba(2,6,23,0.6)}
+.card h3{margin:0 0 0.4rem;color:var(--accent)}
+.card .meta{color:var(--muted);margin-bottom:0.6rem}
+
+/* features */
+.features{max-width:1100px;margin:2rem auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;padding:0 1rem}
+.feature{background:rgba(255,255,255,0.02);padding:1rem;border-radius:8px;text-align:center}
+
+/* form and content */
+.form-main{display:flex;justify-content:center;padding:2rem 1rem}
+.form-card{width:100%;max-width:520px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:1.2rem;border-radius:10px;border:1px solid rgba(255,255,255,0.04)}
+.form-card h2{text-align:center;margin-top:0}
+label{display:block;margin-top:0.8rem;color:var(--muted);font-size:14px}
+input,select{width:100%;padding:10px;margin-top:6px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+.form-msg{margin-top:0.8rem;color:var(--accent);font-weight:600}
+
+/* content and leaderboard */
+.content{max-width:900px;margin:1.5rem auto;padding:0 1rem}
+.rules-list{background:rgba(255,255,255,0.02);padding:1rem;border-radius:8px}
+.leaderboard{width:100%;border-collapse:collapse;margin-top:1rem}
+.leaderboard th, .leaderboard td{padding:10px;border-bottom:1px solid rgba(255,255,255,0.03);text-align:left}
+.leaderboard th{color:var(--muted)}
+
+/* footer */
+.site-footer{text-align:center;padding:1rem;margin-top:2rem;color:var(--muted);font-size:13px}
+
+/* small screens */
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;}
+  .hero-text h1{font-size:32px}
+}
+@media (max-width:600px){
+  .nav{display:none}
+  .hamburger{display:block}
+}
